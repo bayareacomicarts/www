@@ -1,0 +1,9 @@
+.title {
+  font-size: clamp(2.75rem, 12vw, 7rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  text-shadow:
+    rem(4px) rem(4px) 0 var(--mantine-color-pink-5),
+    rem(8px) rem(8px) 0 var(--mantine-color-violet-5);
+}
