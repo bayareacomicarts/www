@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Button, Container, Group, Text } from '@mantine/core';
+import { Button, Container, Group, Anchor } from '@mantine/core';
 
 const links = [
   { href: '/', label: 'Home' },
@@ -19,9 +19,9 @@ export function SiteNav() {
   return (
     <Container size="lg" py="md">
       <Group justify="space-between">
-        <Text fw={900} size="xl">
-          website
-        </Text>
+        <Anchor component={Link} href="/" fw={800} fz={'1.5rem'} c={'blue'}>
+          Bay Area Comic Arts
+        </Anchor>
         <Group gap="xs" component="nav" aria-label="Main">
           {links.map((link) => {
             const isActive = pathname === link.href;
