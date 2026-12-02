@@ -12,6 +12,14 @@ import { theme } from '@/theme';
 export const metadata: Metadata = {
   title: 'My Site',
   description: 'Built with Next.js + Mantine',
+  openGraph: {
+    title: 'BACC',
+    url: '/',
+    type: 'website',
+    images: [
+      { url: '/manjupoop.jpg', width: 1200, height: 630, alt: 'We are gaming' },
+    ],
+  },
 };
 
 export default function RootLayout({

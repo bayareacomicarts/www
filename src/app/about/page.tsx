@@ -4,6 +4,14 @@ import { Container, Stack, Text, Title } from '@mantine/core';
 
 export const metadata: Metadata = {
   title: 'About',
+  openGraph: {
+    title: 'BACC About',
+    url: '/about',
+    type: 'website',
+    images: [
+      { url: '/manjupoop.jpg', width: 1200, height: 630, alt: 'We are gaming' },
+    ],
+  },
 };
 
 export default function AboutPage() {
