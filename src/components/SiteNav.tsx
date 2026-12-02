@@ -7,6 +7,10 @@ import { Button, Container, Group, Text } from '@mantine/core';
 const links = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
+  { href: '/applications', label: 'Artist Applications' },
+  { href: '/register', label: 'Attendee Registration' },
+  { href: '/plan', label: 'Plan Your Visit' },
+  { href: '/contact', label: 'Contact' },
 ];
 
 export function SiteNav() {
