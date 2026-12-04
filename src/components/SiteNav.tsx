@@ -6,7 +6,7 @@ import { Button, Container, Group, Anchor } from '@mantine/core';
 
 const links = [
   { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
+  { href: '/about', label: 'About & FAQs' },
   { href: '/applications', label: 'Artist Applications' },
   { href: '/register', label: 'Attendee Registration' },
   { href: '/plan', label: 'Plan Your Visit' },

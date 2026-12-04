@@ -1,4 +1,4 @@
-import { Container, Stack, Text, Title } from '@mantine/core';
+import { Center, Container, Stack, Text, Title } from '@mantine/core';
 import Image from 'next/image';
 import classes from './page.module.css';
 
@@ -6,14 +6,23 @@ export default function HomePage() {
   return (
     <main>
       <Container size="lg">
-        <Stack className={classes.hero} gap="xl">
-          <Title order={1} className={classes.title}>
-            We are gaming.
-          </Title>
-          <Text className={classes.lead} size="xl">
-            Hello, world!
-          </Text>
-        </Stack>
+        <Center>
+          <Stack className={classes.hero} gap="xl">
+            <Title order={2}>
+              BAY AREA COMIC ART BONANZA <br />
+              (Fall 2027 San Francisco Bay Area)
+            </Title>
+            <Title order={1} className={classes.title}>
+              Doujinshi & Indie Comic Event
+            </Title>
+            <Text className={classes.lead} size="xl">
+              Join us for a one day event for self published comics in Silicon
+              Valley&lsquo;s Bay Area! <br />
+              Our site is still under construction. Check back later or follow
+              our social media for updates.
+            </Text>
+          </Stack>
+        </Center>
       </Container>
       <Container size="sm" py="xl">
         <Stack component="figure" align="center" gap="xs" m={0}>
