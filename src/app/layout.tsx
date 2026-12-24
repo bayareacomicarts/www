@@ -8,6 +8,7 @@ import {
 } from '@mantine/core';
 import { SiteNav } from '@/components/SiteNav';
 import { theme } from '@/theme';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'My Site',
@@ -36,6 +37,7 @@ export default function RootLayout({
         <MantineProvider theme={theme} defaultColorScheme="auto">
           <SiteNav />
           {children}
+          <SiteFooter />
         </MantineProvider>
       </body>
     </html>
